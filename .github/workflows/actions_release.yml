@@ -6,11 +6,10 @@ on:
       tag:
         description: "Tag for the release"
         required: true
-      script:
-        description: "Specify the build script to run"
+      node_version:
+        description: "Specify Node.js version (e.g., '18', '20', 'lts/*')"
         required: false
-        type: string
-        default: "yarn all"
+        default: "24"
 
 permissions:
   contents: read
@@ -26,3 +25,4 @@ jobs:
     with:
       tag: "${{ github.event.inputs.tag }}"
       script: "${{ github.event.inputs.script }}"
+      node_version: "${{ github.event.inputs.node_version }}"

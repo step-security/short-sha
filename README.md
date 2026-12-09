@@ -1,3 +1,5 @@
+[![StepSecurity Maintained Action](https://raw.githubusercontent.com/step-security/maintained-actions-assets/main/assets/maintained-action-banner.png)](https://docs.stepsecurity.io/actions/stepsecurity-maintained-actions)
+
 # Short SHA
 
 `short-sha` is a GitHub Action than provides an output `sha` with the shortened commit SHA.
@@ -7,15 +9,15 @@
 You can access the shortened value with either `${{ steps.short-sha.outputs.sha }}` (`short-sha` being the name of the action step) or `${{ env.SHA }}`.
 
 ```yaml
-name: 'build-test'
+name: "build-test"
 on: [push]
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: step-security/short-sha@v3
+      - uses: actions/checkout@v7
+      - uses: step-security/short-sha@v5
         id: short-sha
         with:
           length: 6
