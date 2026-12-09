@@ -3,23 +3,15 @@ name: NPM Audit Fix Run
 on:
   workflow_dispatch:
     inputs:
-      package_manager:
-        description: "Specify package manager (npm or yarn)"
-        required: false
-        default: "yarn"
       base_branch:
         description: "Specify a base branch"
         required: false
         default: "main"
-      script:
-        description: "Specify the build script to run"
-        required: false
-        type: string
-        default: "yarn all"
       node_version:
         description: "Specify Node.js version (e.g., '18', '20', 'lts/*')"
         required: false
         default: "24"
+
   schedule:
     - cron: "0 0 * * 1"
 
