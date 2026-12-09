@@ -1,6 +1,6 @@
 {
   "name": "@step-security/short-sha",
-  "version": "0.0.0",
+  "version": "5.0.0",
   "private": true,
   "description": "Github Action to shorten the git SHA1 and make it accessible in outputs",
   "main": "lib/main.js",

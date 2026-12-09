@@ -16,8 +16,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: step-security/short-sha@v3
+      - uses: actions/checkout@v7
+      - uses: step-security/short-sha@v5
         id: short-sha
         with:
           length: 6
